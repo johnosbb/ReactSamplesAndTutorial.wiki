@@ -5,3 +5,7 @@ Welcome to the ReactSamplesAndTutorial wiki!
 mkdir TicTacToe
 cd TicTacToe
 npx nano-react-app tictactoe
+cd tictactoe
+npm install
+npm start
+
