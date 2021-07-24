@@ -9,3 +9,8 @@ Welcome to the ReactSamplesAndTutorial wiki!
 * npm install
 * npm start
 
+
+
+React Snippets Extension
+[Snippets Extension Site](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
+rafce - Create component outline
