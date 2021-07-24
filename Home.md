@@ -13,4 +13,5 @@ Welcome to the ReactSamplesAndTutorial wiki!
 
 React Snippets Extension
 [Snippets Extension Site](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
+
 rafce - Create component outline
